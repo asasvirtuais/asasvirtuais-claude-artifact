@@ -1,0 +1,32 @@
+{
+  "name": "asasvirtuais-artifact",
+  "description": "Run the asasvirtuais framework inside a Claude artifact, on the artifact's own shared database, with a browser fallback for views without it.",
+  "type": "module",
+  "version": "1.0.0",
+  "keywords": ["asasvirtuais", "claude", "artifact", "react", "zod", "fdd", "architecture"],
+  "homepage": "https://asasvirtuais.com/framework",
+  "repository": { "type": "git", "url": "git+https://github.com/asasvirtuais/asasvirtuais-artifact.git" },
+  "author": { "name": "Asas Virtuais", "url": "https://asasvirtuais.com" },
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "./index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "asasvirtuais": "^6.1.0"
+  },
+  "peerDependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.5"
+  }
+}
