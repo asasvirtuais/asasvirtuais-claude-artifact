@@ -1,11 +1,11 @@
 {
-  "name": "asasvirtuais-artifact",
+  "name": "asasvirtuais-claude-artifact",
   "description": "Run the asasvirtuais framework inside a Claude artifact, on the artifact's own shared database, with a browser fallback for views without it.",
   "type": "module",
   "version": "1.0.0",
   "keywords": ["asasvirtuais", "claude", "artifact", "react", "zod", "fdd", "architecture"],
   "homepage": "https://asasvirtuais.com/framework",
-  "repository": { "type": "git", "url": "git+https://github.com/asasvirtuais/asasvirtuais-artifact.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/asasvirtuais/asasvirtuais-claude-artifact.git" },
   "author": { "name": "Asas Virtuais", "url": "https://asasvirtuais.com" },
   "license": "SEE LICENSE IN LICENSE",
   "main": "./index.ts",

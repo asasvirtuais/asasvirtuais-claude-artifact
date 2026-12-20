@@ -1,14 +1,14 @@
-# asasvirtuais-artifact
+# asasvirtuais-claude-artifact
 
 Runs an app built on the [asasvirtuais framework](https://asasvirtuais.com/framework) inside a Claude artifact, on the artifact's own database (its `db` capability). Rows are shared by everyone who may change the artifact's data, stay between visits and republishes, and arrive live for other viewers.
 
 ```sh
-npm install asasvirtuais asasvirtuais-artifact zod
+npm install asasvirtuais asasvirtuais-claude-artifact zod
 ```
 
 ```ts
 // app/db.ts
-import { artifactInterface, browserInterface } from 'asasvirtuais-artifact'
+import { artifactInterface, browserInterface } from 'asasvirtuais-claude-artifact'
 import { schema } from './schema'
 
 export const db = artifactInterface(schema, window.claude?.use('db') ?? null, {
